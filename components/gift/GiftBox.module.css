@@ -1,0 +1,6 @@
+.gift { display: inline-flex; vertical-align: middle; align-items: center; justify-content: center; width: 44px; height: 44px; margin: -14px -8px -14px 4px; opacity: .6; transition: opacity .2s, transform .2s; }
+.gift:hover, .gift:focus-visible { opacity: 1; transform: rotate(-5deg) translateY(-2px); }
+.gift svg { width: 26px; height: 28px; overflow: visible; }
+.gift .ribbon { transition: stroke .2s; }
+.gift:hover .ribbon, .gift:focus-visible .ribbon { stroke: var(--accent); }
+@media (prefers-reduced-motion: reduce) { .gift { transition: none; } .gift:hover, .gift:focus-visible { transform: none; } }
